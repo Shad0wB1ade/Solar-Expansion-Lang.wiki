@@ -1,4 +1,5 @@
 **# Welcome to the Solar Expansion Wiki!**
+**# ## This WIKI is no longer valid**
 
 Solar Expansion is a mod that adds solar panels to Thermal Expansion and a new type of metal!
 
