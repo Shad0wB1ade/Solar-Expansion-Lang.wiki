@@ -1,4 +1,4 @@
-# Solar Expansion Wiki
+# **Solar Expansion Wiki**
 
 ### Leadstone Solar Panel:
 * Generation:1RF/t
