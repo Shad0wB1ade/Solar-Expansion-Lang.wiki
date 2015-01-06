@@ -13,3 +13,10 @@
 * Capacity:8000RF
 
 ![](http://i.imgur.com/A0BoiNx.png)
+
+### Redstone Solar Panel:
+* Generation:64RF/t
+* Transfer:128RF/t
+* Capacity:64000RF
+
+![](http://i.imgur.com/JyXyqA2.png)
