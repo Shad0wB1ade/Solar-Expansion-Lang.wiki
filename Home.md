@@ -1,1 +1,7 @@
-# There is no WIKI for the new version of Solar Expansion yet... Go to the Minecraft Forum for more info!
+# Solar Expansion Wiki
+
+Leadstone Solar Panel:
+Generation:1RF/t
+Transfer:2RF/t
+Capacity:1000RF
+![](http://i.imgur.com/al3Yt42.png)
