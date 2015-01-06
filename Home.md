@@ -20,3 +20,24 @@
 * Capacity:64000RF
 
 ![](http://i.imgur.com/JyXyqA2.png)
+
+### Resonant Solar Panel:
+* Generation:512RF/t
+* Transfer:1024RF/t
+* Capacity:512000RF
+
+![](http://i.imgur.com/cJwNjaV.png)
+
+### Advanced Solar Panel:
+* Generation:4096RF/t
+* Transfer:8192RF/t
+* Capacity:4096000RF
+
+![](http://i.imgur.com/OiDIjVa.png)
+
+### Ultimate Solar Panel:
+* Generation:32768RF/t
+* Transfer:65536RF/t
+* Capacity:32768000RF
+
+![](http://i.imgur.com/j9OHV6v.png)
