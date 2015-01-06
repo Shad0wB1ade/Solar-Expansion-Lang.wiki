@@ -41,3 +41,19 @@
 * Capacity:32768000RF
 
 ![](http://i.imgur.com/j9OHV6v.png)
+
+### Recipes for Solar Panel crafting components:
+
+![](http://i.imgur.com/ODOpkZD.png)
+
+![](http://i.imgur.com/jgwy7Os.png)
+
+![](http://i.imgur.com/JRnfTqQ.png)
+
+![](http://i.imgur.com/7AtP1vr.png)
+
+![](http://i.imgur.com/OvK89vb.png)
+
+![](http://i.imgur.com/3Pirjzt.png)
+
+![](http://i.imgur.com/PwNsmPV.png)
