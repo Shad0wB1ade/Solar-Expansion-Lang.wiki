@@ -42,6 +42,8 @@
 
 ![](http://i.imgur.com/j9OHV6v.png)
 
+**_Please note that Solar Panels output energy out of the bottom side!_**
+
 ### Recipes for Solar Panel crafting components:
 
 ![](http://i.imgur.com/ODOpkZD.png)
