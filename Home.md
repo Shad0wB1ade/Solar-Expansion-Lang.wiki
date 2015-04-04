@@ -1,3 +1,5 @@
+# **_Sorry This Page is now outdated... I will update it when I have time!_**
+
 # **Solar Expansion Wiki**
 
 ### Leadstone Solar Panel:
