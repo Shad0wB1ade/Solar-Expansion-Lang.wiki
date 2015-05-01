@@ -1,4 +1,4 @@
-# **_Sorry This Page is now outdated... I will update it when I have time!_**
+# **_Sorry This Page is now outdated... I will update it when I have time! Also the recipes are very different._**
 
 # **Solar Expansion Wiki**
 
